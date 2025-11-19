@@ -1,0 +1,3 @@
+id;nombre;email;telefono;cargo;salario
+1;Carlos Ruiz;cr@example.com;3100000000;ADMIN;3000000
+2;Maria Lopez;ml@example.com;3100000001;ENTRENADOR;2500000
